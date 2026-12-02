@@ -31,7 +31,7 @@ Eine Data Story besteht nicht nur aus Zahlen und Diagrammen. Die Daten müssen s
 - Für einen Teil der Untersuchung wurde die Anzahl Kinos pro Gemeinde pro Jahr analysiert. Während des Projekts haben wir bemerkt, dass 1979 der Kanton Jura gegründet wurde und in diesem Rahmen einige Gemeinden vom Kanton Bern in den Kanton Jura übergegangen sind. Diese Gemeinden existierten im Datensatz deshalb zweifach, aber jeweils nur mit einem Teil der Daten. Dieses Problem mussten wir manuell beheben und die zwei Gemeinden (BE und JU) zu einer zusammenführen.
 - Eine weitere Herausforderung war es, die passenden Darstellungsformen für unsere Daten zu finden, sodass die Diagramme aussagekräftig und leicht verständlich, aber trotzdem vollständig und umfänglich sind.
 - Erst nachdem wir das Projekt Kollegen ausserhalb unserer Arbeitsgruppe gezeigt haben, haben wir realisiert, dass wir nicht präzise genug die Daten beschrieben und interpretiert haben. Danach haben wir versucht die Daten nicht nur zu beschreiben, sondern auch zu interpretieren. 
-- Eine weitere Schwierigkeit war den Code sauber zu behalten. Als wir die Korrektur mit KI durchegführt
+- Eine weitere Schwierigkeit war den Code sauber zu behalten. Als wir die Korrektur mit KI durchegführt haben wurde der Code oft durcheinander gebracht. Bis wir den Code für unseren Geschmack wieder hergestellt hatten, ging uns wertvolle Zeit verloren. Es wäre von Vorteil wenn KI demnächst nur punktuell eingesetzt wird.
 
 ---
 ## Benutzte Ressourcen
