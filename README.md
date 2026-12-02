@@ -29,8 +29,9 @@ Eine Data Story besteht nicht nur aus Zahlen und Diagrammen. Die Daten müssen s
 ## Schwierigkeiten
 - Zu Beginn des Projekts waren wir etwas verloren mit den JSON-Dateien. Es dauerte etwas, um zu verstehen, welche Daten vorhanden sind und wie man diese lesen muss.
 - Für einen Teil der Untersuchung wurde die Anzahl Kinos pro Gemeinde pro Jahr analysiert. Während des Projekts haben wir bemerkt, dass 1979 der Kanton Jura gegründet wurde und in diesem Rahmen einige Gemeinden vom Kanton Bern in den Kanton Jura übergegangen sind. Diese Gemeinden existierten im Datensatz deshalb zweifach, aber jeweils nur mit einem Teil der Daten. Dieses Problem mussten wir manuell beheben und die zwei Gemeinden (BE und JU) zu einer zusammenführen.
-- FRONTEND?
 - Eine weitere Herausforderung war es, die passenden Darstellungsformen für unsere Daten zu finden, sodass die Diagramme aussagekräftig und leicht verständlich, aber trotzdem vollständig und umfänglich sind.
+- Erst nachdem wir das Projekt Kollegen ausserhalb unserer Arbeitsgruppe gezeigt haben, haben wir realisiert, dass wir nicht präzise genug die Daten beschrieben und interpretiert haben. Danach haben wir versucht die Daten nicht nur zu beschreiben, sondern auch zu interpretieren. 
+- Eine weitere Schwierigkeit war den Code sauber zu behalten. Als wir die Korrektur mit KI durchegführt
 
 ---
 ## Benutzte Ressourcen
@@ -47,7 +48,18 @@ Eine Data Story besteht nicht nur aus Zahlen und Diagrammen. Die Daten müssen s
 
 ### Frontend
 
-- KI wurde zur genrierung und korrektur des Codes benutzt. r
+- Die folgenden Quellen wurden zur Erklärung der Daten genutzt:
+    - [Kinoinfrastruktur nach Gemeinde und Kinotyp](https://statistik.admin.ch/de/asset/36476430)
+    - [Schweizer Kinosterben bedeutet kein Leinwandsterben](https://www.srf.ch/kultur/film-serien/film-und-kinostatistik-schweizer-kinosterben-bedeutet-kein-leinwandsterben)
+    - [Zur Blütezeit gab es 634 Kinos in der Schweiz – so viele sind davon noch übrig](https://www.watson.ch/schweiz/gesellschaft-politik/626873324-nach-corso-aus-wie-sich-die-schweizer-kinolandschaft-veraendert-hat)
+    - [Mangel an US-Blockbustern sorgte 2025 für sinkende Kinoeintritte](https://www.blick.ch/people-tv/kino/rueckgaengige-kinoeintritte-in-der-schweiz/vq1wlhh)
+- Die folgenden Quellen wurden für die Darstellung der Grafiken genutzt:
+    - [Leaflet](https://leafletjs.com/)
+    - [chart.js](https://www.chartjs.org/)
+- Zur Recherche, Fehlerbehebung und Optimierung des Codes wurde KI verwendet:
+    - Copilot
+    - Claude AI
+    - Gemini
 
 ---
 

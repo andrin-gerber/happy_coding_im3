@@ -40,11 +40,12 @@ body {
     touch-action: pan-y;         /* horizontal gestures go to our JS */
 }
 
-.about-text {
-    columns: 2;
-    column-gap: 2.5rem;
-    text-align: left;
+
+p {
+    text-align: justify;
+    hyphens: auto;
 }
+
 
 /* --------------------------------------------------
    VIEWPORT / SLIDER BASIS
@@ -628,14 +629,13 @@ body {
 
 .history-copy p {
     margin: 0;
-
-    font-size: clamp(0.85rem, 1.15vw, 1.05rem);
-    line-height: 1.3;
-    letter-spacing: 0.025em;
-
+    font-size: clamp(0.8rem, 1vw, 0.95rem);
+    line-height: 1.45;
+    letter-spacing: 0.02em;
     text-align: justify;
     hyphens: auto;
 }
+
 
 /* Auf schmalen Bildschirmen steht der Text unter den Bildern. */
 @media (max-width: 700px) {
@@ -659,9 +659,9 @@ body {
     }
 
     .history-copy p {
-        font-size: 1rem;
-        line-height: 1.45;
-        text-align: left;
+        font-size: 0.85rem;
+        line-height: 1.4;
+        text-align: justify;
     }
 }
 
@@ -1069,63 +1069,74 @@ body {
 .about-layout {
     width: 100%;
     height: 100%;
-    padding: 5vh 5vw;
+    padding: 4vh 5vw 8vh;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 5vh;
-}
-
-.team-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-}
-
-.team-member h3 {
-    margin: 0.5rem 0 0.4rem;
-}
-
-.team-member p {
-    margin: 0;
-    color: #aaaaaa;
+    align-items: center;       /* Zentriert alle Kindelemente horizontal */
+    gap: 3vh;
+    box-sizing: border-box;
 }
 
 .about-header {
+    width: 100%;
     text-align: center;
 }
 
 .about-text {
-    max-width: 70ch;
+    max-width: 75ch;
     margin: 1rem auto 0;
     line-height: 1.6;
 }
 
-.team-member {
-    text-align: center;
-    width: 15vw;
+.team-grid {
+    display: flex;
+    justify-content: center;   /* Zentriert die 4 Kärtchen horizontal */
+    align-items: flex-start;
+    gap: clamp(1rem, 2.5vw, 3rem);
+
+    width: 100%;
+    margin-left: auto;         /* Verhindert Linksbündigkeit */
+    margin-right: auto;
 }
 
+.team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;       /* Zentriert Bild, Name und Untertitel zueinander */
+    text-align: center;
+    width: clamp(90px, 9vw, 120px); /* Einheitliche, kompakte Breite */
+}
 
 .team-image-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;       /* Quadratisch und identische Grösse für alle 4 */
     overflow: hidden;
-
-    display: grid;
-    place-items: center;
-
     border: 1px solid #555555;
-    color: #777777;
+    background: #111;
 }
 
 .team-image-placeholder img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: cover;         /* Füllt die Box einheitlich aus */
     object-position: center;
     display: block;
 }
 
+.team-member h3 {
+    margin: 0.6rem 0 0.2rem;
+    font-size: clamp(0.8rem, 1vw, 0.95rem);
+    white-space: nowrap;
+}
+
+.team-member p {
+    margin: 0;
+    color: #aaaaaa;
+    font-size: clamp(0.7rem, 0.85vw, 0.8rem);
+    white-space: nowrap;
+}
 
 
 /* =========================
@@ -1166,29 +1177,97 @@ body {
 }
 
 @media (max-width: 700px) {
-    .team-grid {
-        grid-template-columns: repeat(2, 1fr);
+    /* Bestehende mobile Regeln für .slide--conclusion anpassen/ergänzen */
+
+    .slide--conclusion .split-layout {
+        inset: 5% 6% 18%;
+        display: flex;
+        flex-direction: column;
+        align-content: start;
         gap: 1.5rem;
-    }
-
-    .about-layout {
         overflow-y: auto;
-        justify-content: flex-start;
     }
 
-    .conclusion-image-placeholder {
-        min-height: 250px;
+    .slide--conclusion .split-visual {
+        order: -1;                 /* Platziert das Bild zwingend vor dem Text */
+        width: 100%;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .slide--conclusion .conclusion-image-placeholder {
+        width: 100%;
+        min-height: 0;
+        height: clamp(160px, 28vh, 240px);
+        overflow: hidden;
+    }
+
+    .slide--conclusion .conclusion-image-placeholder img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;         /* Passt das Bild sauber in den Rahmen ein */
+        object-position: center;
+        display: block;
+    }
+
+    .slide--conclusion .split-copy {
+        width: 100%;
     }
 }
 
+
+/* Bildunterschrift / Legende unterhalb der Visualisierungen */
+.chart-caption {
+    flex-shrink: 0;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #aaaaaa;
+    text-align: left; /* Bleibt als Legende linksbündig */
+}
+
+/* Titel im Textbereich */
+.split-copy h2 {
+    margin: 0 0 clamp(1rem, 1.8vw, 1.8rem);
+    font-size: clamp(1.4rem, 2.2vw, 2.4rem);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+/* Zentrierter Titel über der gesamten Seite */
 .chart-page-header {
+    position: absolute;
+    top: 5vh;
+    left: 0;
     width: 100%;
-    padding-top: 2rem;
     text-align: center;
+    z-index: 10;
 }
 
 .chart-page-header h2 {
     margin: 0;
+    font-size: clamp(1.6rem, 2.8vw, 3rem);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+}
+
+/* Bildunterschrift / Legende unter den Grafiken */
+.chart-caption {
+    flex-shrink: 0;
+    margin-top: 0.6rem;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: #888888;
+    text-align: left;
+}
+
+/* Abstand nach oben im Split-Layout sicherstellen */
+.slide--chart .split-layout,
+.slide--map .split-layout,
+.slide--scatter .split-layout {
+    inset: 15% 6% 16%;
 }
 
 
