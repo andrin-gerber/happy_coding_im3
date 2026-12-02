@@ -47,8 +47,7 @@ Eine Data Story besteht nicht nur aus Zahlen und Diagrammen. Die Daten müssen s
 
 ### Frontend
 
-- ...
-- KI ...
+- KI wurde zur genrierung und korrektur des Codes benutzt. r
 
 ---
 
