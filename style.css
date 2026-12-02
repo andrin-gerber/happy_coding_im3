@@ -1069,30 +1069,18 @@ body {
 .about-layout {
     width: 100%;
     height: 100%;
-    padding: 5vh 5vw;
+    padding: 4vh 5vw 8vh;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 5vh;
-}
-
-.team-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-}
-
-.team-member h3 {
-    margin: 0.5rem 0 0.4rem;
-}
-
-.team-member p {
-    margin: 0;
-    color: #aaaaaa;
+    align-items: center;       /* Zentriert alle Kindelemente horizontal */
+    gap: 3vh;
+    box-sizing: border-box;
 }
 
 .about-header {
+    width: 100%;
     text-align: center;
 }
 
@@ -1100,32 +1088,58 @@ body {
     max-width: 70ch;
     margin: 1rem auto 0;
     line-height: 1.6;
+    columns: 2;
+    column-gap: 2.5rem;
+    text-align: left;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;   /* Zentriert die 4 Kärtchen horizontal */
+    align-items: flex-start;
+    gap: clamp(1rem, 2.5vw, 3rem);
+
+    width: 100%;
+    margin-left: auto;         /* Verhindert Linksbündigkeit */
+    margin-right: auto;
 }
 
 .team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;       /* Zentriert Bild, Name und Untertitel zueinander */
     text-align: center;
-    width: 15vw;
+    width: clamp(90px, 9vw, 120px); /* Einheitliche, kompakte Breite */
 }
 
-
 .team-image-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;       /* Quadratisch und identische Grösse für alle 4 */
     overflow: hidden;
-
-    display: grid;
-    place-items: center;
-
     border: 1px solid #555555;
-    color: #777777;
+    background: #111;
 }
 
 .team-image-placeholder img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: cover;         /* Füllt die Box einheitlich aus */
     object-position: center;
     display: block;
 }
 
+.team-member h3 {
+    margin: 0.6rem 0 0.2rem;
+    font-size: clamp(0.8rem, 1vw, 0.95rem);
+    white-space: nowrap;
+}
+
+.team-member p {
+    margin: 0;
+    color: #aaaaaa;
+    font-size: clamp(0.7rem, 0.85vw, 0.8rem);
+    white-space: nowrap;
+}
 
 
 /* =========================
@@ -1167,8 +1181,14 @@ body {
 
 @media (max-width: 700px) {
     .team-grid {
-        grid-template-columns: repeat(2, 1fr);
+        display: grid;
+        grid-template-columns: repeat(2, 110px);
+        justify-content: center;  /* Hält auch die 2x2-Darstellung exakt in der Mitte */
         gap: 1.5rem;
+    }
+
+    .team-member {
+        width: 110px;
     }
 
     .about-layout {
@@ -1180,6 +1200,7 @@ body {
         min-height: 250px;
     }
 }
+
 
 .chart-page-header {
     width: 100%;
