@@ -629,14 +629,13 @@ p {
 
 .history-copy p {
     margin: 0;
-
-    font-size: clamp(0.85rem, 1.15vw, 1.05rem);
-    line-height: 1.3;
-    letter-spacing: 0.025em;
-
+    font-size: clamp(0.8rem, 1vw, 0.95rem);
+    line-height: 1.45;
+    letter-spacing: 0.02em;
     text-align: justify;
     hyphens: auto;
 }
+
 
 /* Auf schmalen Bildschirmen steht der Text unter den Bildern. */
 @media (max-width: 700px) {
@@ -660,8 +659,8 @@ p {
     }
 
     .history-copy p {
-        font-size: 1rem;
-        line-height: 1.45;
+        font-size: 0.85rem;
+        line-height: 1.4;
         text-align: justify;
     }
 }
