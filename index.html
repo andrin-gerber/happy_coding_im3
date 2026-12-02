@@ -241,28 +241,30 @@
         </section>
         <!-- SLIDE 3 -->
         <section
-          class="slide slide--chart"
-          aria-labelledby="chartHeading"
-          inert
+                class="slide slide--chart"
+                aria-labelledby="chartHeading"
+                inert
         >
           <div class="chart-page-header">
-            <h2 id="chartHeading">
-              Entwicklung der Anzahl Kinos von 1966 bis 2025 in der Schweiz
-            </h2>
+            <h2 id="chartHeading">Das grosse Saalsterben</h2>
           </div>
 
           <div class="split-layout">
             <div class="split-visual">
               <div class="chart-container">
                 <canvas
-                  id="cinemaChart"
-                  role="img"
-                  aria-label="Entwicklung der Kinoanzahl. Noch keine Daten vorhanden."
+                        id="cinemaChart"
+                        role="img"
+                        aria-label="Entwicklung der Kinoanzahl. Noch keine Daten vorhanden."
                 >
                   Noch keine Daten vorhanden.
                 </canvas>
               </div>
 
+              <!-- Ausführliche Beschreibung unter dem Diagramm -->
+              <p class="chart-caption">
+                Entwicklung der Anzahl Kinos von 1966 bis 2025 in der Schweiz.
+              </p>
               <p class="chart-source"></p>
             </div>
 
@@ -296,14 +298,13 @@
             </div>
           </div>
         </section>
+
         <!-- SLIDE 4 -->
         <section class="slide slide--map" aria-labelledby="mapHeading" inert>
           <div class="chart-page-header">
-            <h2 id="chartHeading">
-              Geographische Verteilung der Kinos von 1966 bis 2025 in der
-              Schweiz
-            </h2>
+            <h2 id="mapHeading">Rückzug aus der Fläche</h2>
           </div>
+
           <div class="split-layout">
             <div class="split-visual">
               <div id="swissMap" aria-label="Karte der Schweizer Kantone"></div>
@@ -315,15 +316,19 @@
                 </label>
 
                 <input
-                  type="range"
-                  id="mapYear"
-                  min="1966"
-                  max="2025"
-                  value="2025"
-                  step="1"
+                        type="range"
+                        id="mapYear"
+                        min="1966"
+                        max="2025"
+                        value="2025"
+                        step="1"
                 />
               </div>
 
+              <!-- Ausführliche Beschreibung unter der Karte -->
+              <p class="chart-caption">
+                Geographische Verteilung der Kinos von 1966 bis 2025 in der Schweiz.
+              </p>
               <p id="mapStatus" aria-live="polite">Karte wird geladen …</p>
             </div>
 
@@ -352,29 +357,33 @@
             </div>
           </div>
         </section>
+
+        <!-- SLIDE 5 -->
         <section
-          class="slide slide--scatter"
-          aria-labelledby="scatterHeading"
-          inert
+                class="slide slide--scatter"
+                aria-labelledby="scatterHeading"
+                inert
         >
           <div class="chart-page-header">
-            <h2 id="chartHeading">
-              Vergleich der Anzahl Kinos und Kinosäle pro Gemeinde in der
-              Schweiz zwischen 1966 und 2025
-            </h2>
+            <h2 id="scatterHeading">Klasse statt Masse</h2>
           </div>
+
           <div class="split-layout">
             <div class="split-visual">
               <div class="chart-container">
                 <canvas
-                  id="scatterChart"
-                  role="img"
-                  aria-label="Zusammenhang zwischen Anzahl Kinos und Anzahl Kinosälen pro Gemeinde."
+                        id="scatterChart"
+                        role="img"
+                        aria-label="Zusammenhang zwischen Anzahl Kinos und Anzahl Kinosälen pro Gemeinde."
                 >
                   Noch keine Daten vorhanden.
                 </canvas>
               </div>
 
+              <!-- Ausführliche Beschreibung unter dem Streudiagramm -->
+              <p class="chart-caption">
+                Vergleich der Anzahl Kinos und Kinosäle pro Gemeinde (1966 vs. 2025).
+              </p>
               <p class="chart-source"></p>
             </div>
 
@@ -403,6 +412,7 @@
             </div>
           </div>
         </section>
+
         <section
           class="slide slide--conclusion"
           aria-labelledby="conclusionHeading"

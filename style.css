@@ -1216,14 +1216,58 @@ p {
 }
 
 
+/* Bildunterschrift / Legende unterhalb der Visualisierungen */
+.chart-caption {
+    flex-shrink: 0;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #aaaaaa;
+    text-align: left; /* Bleibt als Legende linksbündig */
+}
+
+/* Titel im Textbereich */
+.split-copy h2 {
+    margin: 0 0 clamp(1rem, 1.8vw, 1.8rem);
+    font-size: clamp(1.4rem, 2.2vw, 2.4rem);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+/* Zentrierter Titel über der gesamten Seite */
 .chart-page-header {
+    position: absolute;
+    top: 5vh;
+    left: 0;
     width: 100%;
-    padding-top: 2rem;
     text-align: center;
+    z-index: 10;
 }
 
 .chart-page-header h2 {
     margin: 0;
+    font-size: clamp(1.6rem, 2.8vw, 3rem);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+}
+
+/* Bildunterschrift / Legende unter den Grafiken */
+.chart-caption {
+    flex-shrink: 0;
+    margin-top: 0.6rem;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: #888888;
+    text-align: left;
+}
+
+/* Abstand nach oben im Split-Layout sicherstellen */
+.slide--chart .split-layout,
+.slide--map .split-layout,
+.slide--scatter .split-layout {
+    inset: 15% 6% 16%;
 }
 
 
