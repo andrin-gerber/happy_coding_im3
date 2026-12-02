@@ -41,8 +41,6 @@ body {
 }
 
 .about-text {
-    columns: 2;
-    column-gap: 2.5rem;
     text-align: left;
 }
 
@@ -1085,12 +1083,10 @@ body {
 }
 
 .about-text {
-    max-width: 70ch;
+    max-width: 75ch;
     margin: 1rem auto 0;
     line-height: 1.6;
-    columns: 2;
-    column-gap: 2.5rem;
-    text-align: left;
+    text-align: center;
 }
 
 .team-grid {
