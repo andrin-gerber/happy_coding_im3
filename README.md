@@ -1,4 +1,4 @@
-# Projekt dokumentation Kinosterben in der Schweiz
+# Projektdokumentation Kinosterben in der Schweiz
 
 ## Über das Projekt
 Das Datenjournalismus-Projekt analysiert den tiefgreifenden Wandel der Schweizer Kinolandschaft von den 1960er-Jahren bis in die Gegenwart. Anhand historischer und aktueller Daten wird sichtbar gemacht, wie viele Kinos verschwunden sind, wie sich ihre Standorte verlagert und Kapazitäten verändert haben.
