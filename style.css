@@ -40,9 +40,12 @@ body {
     touch-action: pan-y;         /* horizontal gestures go to our JS */
 }
 
-.about-text {
-    text-align: left;
+
+p {
+    text-align: justify;
+    hyphens: auto;
 }
+
 
 /* --------------------------------------------------
    VIEWPORT / SLIDER BASIS
@@ -659,7 +662,7 @@ body {
     .history-copy p {
         font-size: 1rem;
         line-height: 1.45;
-        text-align: left;
+        text-align: justify;
     }
 }
 
@@ -1086,7 +1089,6 @@ body {
     max-width: 75ch;
     margin: 1rem auto 0;
     line-height: 1.6;
-    text-align: center;
 }
 
 .team-grid {
